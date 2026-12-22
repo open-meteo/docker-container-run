@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/open-meteo/docker-container-run/compare/0.1.0...0.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* build ([3d7b23e](https://github.com/open-meteo/docker-container-run/commit/3d7b23e95754855b54b176ee9cd4baab26819a31))
+
 ## [0.1.0](https://github.com/open-meteo/docker-container-run/compare/0.0.17...0.1.0) (2026-12-22)
 
 
